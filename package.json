@@ -1,0 +1,13 @@
+{
+  "name": "filesure-cin-checker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "test:browser": "node --test browser/fix-line.js"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}

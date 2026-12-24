@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CIN and LLPIN checker | FileSure</title>
+  <meta name="description" content="Paste a list of CINs and LLPINs to check the format of each one and see what it means.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%238e44a3'/%3E%3Cpath d='M9 16.5l5 5 9-11' fill='none' stroke='white' stroke-width='3.5'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap"><strong>FileSure</strong><span>CIN and LLPIN checker</span></div>
+  </header>
+
+  <main class="wrap">
+    <section id="editor" aria-labelledby="editor-title">
+      <h1 id="editor-title">Check a list of CINs and LLPINs</h1>
+      <p class="lead">See which ones are typed correctly, what is wrong with the rest, and what each one means.</p>
+      <p id="intro">A <strong>CIN</strong> is a company’s 21-character ID, like L17110MH1973PLC019786. An <strong>LLPIN</strong> is the 7-character ID of an LLP (limited liability partnership), like AAA-1234.</p>
+
+      <div id="todo" class="todo" hidden>
+        <div id="todo-lines" class="todo-lines"></div>
+        <p id="todo-message"></p>
+      </div>
+
+      <label for="list">Your list, one ID per line</label>
+      <p id="list-hint">Copying from a spreadsheet? Paste only the ID column.</p>
+      <div class="list-box">
+        <pre id="gutter" aria-hidden="true">1</pre>
+        <textarea id="list" wrap="off" spellcheck="false" autocomplete="off" autocapitalize="characters"
+          aria-describedby="list-hint list-error todo-message list-note" placeholder="Paste your list here"></textarea>
+      </div>
+      <p id="list-error" class="list-error" role="alert"></p>
+      <div class="editor-actions">
+        <button id="check" class="primary" type="button">Check list</button>
+        <button id="example" class="secondary" type="button">Try an example</button>
+        <p id="list-note">Your list stays in this browser.</p>
+      </div>
+      <noscript>This checker needs JavaScript turned on.</noscript>
+    </section>
+
+    <section id="results" aria-labelledby="results-title" hidden></section>
+  </main>
+
+  <p id="announce" class="sr-only" aria-live="polite"></p>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
