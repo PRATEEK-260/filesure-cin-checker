@@ -1,5 +1,7 @@
 # CIN and LLPIN checker
 
+**Live demo:** https://filesure-cin-checker-rust.vercel.app
+
 Paste a list of Indian company numbers (CINs) and LLP numbers (LLPINs), one per line. The page tells you which ones have a valid format, exactly what is wrong with the rest, and what each one means.
 
 It checks **format only**. It can't tell you whether a company or LLP exists. The checking runs in your browser, so your list isn't sent anywhere.
@@ -86,3 +88,7 @@ Known gaps:
 | `src/codes.js` | State and company type codes |
 | `src/app.js`, `index.html`, `styles.css` | The page |
 | `test/`, `browser/` | Rule tests and browser tests |
+
+## AI chats
+
+The AI chats are unedited /export files from Claude Code. Shortened tool output is how Claude Code exports it.
